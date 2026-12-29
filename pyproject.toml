@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lm-studio-financial-rag-analyst"
+version = "0.1.0"
+description = "Zero-dependency local LM Studio Financial Filing & Actuarial Report RAG Analyst: pure-Python BM25 chunk retriever, grounded citation prompts, localhost:1234/v1 client & warm HTML audit reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Kai Teng (TurkeyKai)"}]
+dependencies = []
+
+[project.scripts]
+local-fin-rag = "local_rag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
